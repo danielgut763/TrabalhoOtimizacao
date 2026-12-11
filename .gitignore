@@ -1,0 +1,17 @@
+# Compiled binaries
+build/
+*.exe
+*.o
+*.obj
+*.out
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# Temporary per-run outputs (keep summary.csv)
+results/*.sol
+results/*.json
+results/infeasible_test.*
+*.sol
