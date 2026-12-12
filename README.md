@@ -20,8 +20,10 @@ Implementação completa do trabalho de **INF05010 — Otimização Combinatóri
 │   ├── solve_milp.py       # Modelo MILP (F1) + relaxação LP por cortes (F2) via SciPy/HiGHS
 │   ├── gen_instances.py    # Gerador de instâncias sintéticas (n=15..500, m até 5988)
 │   └── run_experiments.py  # Pipeline experimental (MILP + SA ref vs SA reheat + verificador)
-├── build.ps1               # Compilação com g++ -std=c++17 -O2 e execução dos testes
-└── GUIA_COMPLETO_IOAD.md   # Guia minucioso de estudo, compreensão e apresentação oral
+├── build.ps1                      # Compilação com g++ -std=c++17 -O2 e execução dos testes
+├── GUIA_COMPLETO_IOAD.md          # Guia técnico minucioso de estudo e apresentação oral
+├── EXPLICACAO_SUPER_DIDATICA.md   # Explicação ilustrada e super didática (com imagens)
+└── imagens/                       # Ilustrações didáticas do trabalho
 ```
 
 ## Compilação
