@@ -1,0 +1,64 @@
+{
+  "instance": "instances_synth\\synth_small_15.txt",
+  "n": 15,
+  "m": 84,
+  "B": 1076,
+  "F1": {
+    "preprocessing": {
+      "orig_m": 84,
+      "kept_m": 74,
+      "removed_root_or_loop": 0,
+      "removed_dominated": 10,
+      "free_presses_b0": 6,
+      "unaffordable_presses": 0
+    },
+    "num_vars": 216,
+    "num_bin_vars": 142,
+    "num_cont_vars": 74,
+    "num_constraints": 172,
+    "lp_f1": 2404.7437562437567,
+    "lp_f1_time": 0.006701099977362901,
+    "milp_status": 0,
+    "milp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "milp_time": 0.1479956000111997,
+    "total_time": 0.15680050000082701,
+    "feasible": true,
+    "best_cost": 2457,
+    "best_bound": 2456.9999999999995,
+    "gap": 0.0,
+    "F": [
+      1,
+      6,
+      8,
+      10,
+      14,
+      16,
+      23,
+      26,
+      38,
+      40,
+      48,
+      49,
+      74,
+      76
+    ],
+    "I": [
+      1,
+      6,
+      8,
+      16,
+      23,
+      38,
+      49,
+      74,
+      76
+    ]
+  },
+  "F2_LP": {
+    "lp_f2": 2415.848484848485,
+    "rounds": 3,
+    "cuts_added": 2,
+    "time": 0.015116100024897605,
+    "status": "optimal"
+  }
+}
